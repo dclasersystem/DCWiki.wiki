@@ -4,4 +4,4 @@ Vi har ändrat lösenord till
 SQLPLUS LASERSERIAL / SECOMARKRAPS
 
 Klagar på att lösenordet är inte giltigt längre
-Man kan ändra till ett nytt direkt.
+Man kan ändra till ett nytt direkt i sqlplus.
