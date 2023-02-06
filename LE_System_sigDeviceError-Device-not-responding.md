@@ -1,4 +1,5 @@
 After successfully connected to the laser we get LE_System_sigDeviceError | Laser: Device not responding | when we access the laser!
+
 **Laser was in auto mode**
 
 `2023-02-06 | 09:21:01,291 | DEBUG | LighterWrapper.Laser.Connect | Trying to create an LaserAxApp instance |`
