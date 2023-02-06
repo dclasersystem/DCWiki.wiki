@@ -2,12 +2,12 @@ After successfully connected to the laser we get LE_System_sigDeviceError | Lase
 
 **Laser was in auto mode**
 
-`2023-02-06 | 09:21:01,291 | DEBUG | LighterWrapper.Laser.Connect | Trying to create an LaserAxApp instance |`
-`2023-02-06 | 09:21:01,546 | DEBUG | LighterWrapper.Laser.Connect | LaserAxApp instance created! |`
-`2023-02-06 | 09:21:01,624 | DEBUG | LighterWrapper.Laser.Connect | Connecting to a remote laser at 192.168.1.4 | `
-`2023-02-06 | 09:21:01,624 | TRACE | LighterWrapper.Laser.Connect | Before connectToDevice | `
-`2023-02-06 | 09:21:01,624 | TRACE | LighterWrapper.Laser.Connect | After connectToDevice | `
-`2023-02-06 | 09:21:01,640 | TRACE | LighterWrapper.Laser.SetLaserReady | SetLaserReady | `
+`2023-02-06 | 09:21:01,291 | DEBUG | LighterWrapper.Laser.Connect | Trying to create an LaserAxApp instance |  `
+`2023-02-06 | 09:21:01,546 | DEBUG | LighterWrapper.Laser.Connect | LaserAxApp instance created! |  `
+`2023-02-06 | 09:21:01,624 | DEBUG | LighterWrapper.Laser.Connect | Connecting to a remote laser at 192.168.1.4 |  `
+`2023-02-06 | 09:21:01,624 | TRACE | LighterWrapper.Laser.Connect | Before connectToDevice |  `
+`2023-02-06 | 09:21:01,624 | TRACE | LighterWrapper.Laser.Connect | After connectToDevice |  `
+`2023-02-06 | 09:21:01,640 | TRACE | LighterWrapper.Laser.SetLaserReady | SetLaserReady |  `
 `2023-02-06 | 09:21:01,718 | TRACE | LighterWrapper.Laser.SetIOMatrixAllPass | SetIOMatrixAllPass | `
 `2023-02-06 | 09:21:01,718 | DEBUG | LighterWrapper.Laser.LE_System_sigDeviceConnected | Laser: Connected to device | `
 `2023-02-06 | 09:21:01,718 | DEBUG | LighterWrapper.Laser.SetPort | setPort - MASK_MATRIXALLPASS - 4096 - 4096 | `
